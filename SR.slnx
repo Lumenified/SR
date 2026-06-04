@@ -1,2 +1,5 @@
 <Solution>
+  <Project Path="Sardirim.Api/Sardirim.Api.csproj" />
+  <Project Path="Sardirim.Domain/Sardirim.Domain.csproj" />
+  <Project Path="Sardirim.Infrastructure/Sardirim.Infrastructure.csproj" />
 </Solution>

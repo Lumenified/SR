@@ -1,0 +1,12 @@
+/home/lumenified/Documents/Projects/SR/Sardirim.Domain/bin/Debug/net10.0/Sardirim.Domain.deps.json
+/home/lumenified/Documents/Projects/SR/Sardirim.Domain/bin/Debug/net10.0/Sardirim.Domain.dll
+/home/lumenified/Documents/Projects/SR/Sardirim.Domain/bin/Debug/net10.0/Sardirim.Domain.pdb
+/home/lumenified/Documents/Projects/SR/Sardirim.Domain/obj/Debug/net10.0/Sardirim.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/lumenified/Documents/Projects/SR/Sardirim.Domain/obj/Debug/net10.0/Sardirim.Domain.AssemblyInfoInputs.cache
+/home/lumenified/Documents/Projects/SR/Sardirim.Domain/obj/Debug/net10.0/Sardirim.Domain.AssemblyInfo.cs
+/home/lumenified/Documents/Projects/SR/Sardirim.Domain/obj/Debug/net10.0/Sardirim.Domain.csproj.CoreCompileInputs.cache
+/home/lumenified/Documents/Projects/SR/Sardirim.Domain/obj/Debug/net10.0/Sardirim.Domain.sourcelink.json
+/home/lumenified/Documents/Projects/SR/Sardirim.Domain/obj/Debug/net10.0/Sardirim.Domain.dll
+/home/lumenified/Documents/Projects/SR/Sardirim.Domain/obj/Debug/net10.0/refint/Sardirim.Domain.dll
+/home/lumenified/Documents/Projects/SR/Sardirim.Domain/obj/Debug/net10.0/Sardirim.Domain.pdb
+/home/lumenified/Documents/Projects/SR/Sardirim.Domain/obj/Debug/net10.0/ref/Sardirim.Domain.dll

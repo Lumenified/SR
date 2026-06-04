@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "FZWk3JK96I4=",
+  "success": true,
+  "projectFilePath": "/home/lumenified/Documents/Projects/SR/Sardirim.Api/Sardirim.Api.csproj",
+  "expectedPackageFiles": [
+    "/home/lumenified/.nuget/packages/microsoft.aspnetcore.openapi/10.0.8/microsoft.aspnetcore.openapi.10.0.8.nupkg.sha512",
+    "/home/lumenified/.nuget/packages/microsoft.openapi/2.0.0/microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
